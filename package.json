@@ -1,0 +1,13 @@
+{
+  "name": "shibabox-v23-world-cup",
+  "version": "23.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.3",
+    "cookie-session": "^2.1.0",
+    "socket.io": "^4.7.5"
+  }
+}
